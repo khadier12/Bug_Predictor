@@ -1,0 +1,12 @@
+data/
+models/*
+!models/final_config.json
+!models/features.json
+*.parquet
+*.parquet.gzip
+*.joblib
+*.keras
+*.pt
+*.zip
+__pycache__/
+.ipynb_checkpoints/
