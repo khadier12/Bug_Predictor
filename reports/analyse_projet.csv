@@ -1,0 +1,16 @@
+fichier,probabilite_%,risque,statut
+mon_projet/src/itsdangerous/signer.py,27.0,Élevé,Analysé
+mon_projet/src/itsdangerous/url_safe.py,25.2,Élevé,Analysé
+mon_projet/tests/test_itsdangerous/test_serializer.py,23.8,Élevé,Analysé
+mon_projet/src/itsdangerous/serializer.py,22.5,Moyen,Analysé
+mon_projet/src/itsdangerous/timed.py,21.5,Moyen,Analysé
+mon_projet/tests/test_itsdangerous/test_signer.py,21.5,Moyen,Analysé
+mon_projet/src/itsdangerous/_json.py,20.5,Moyen,Analysé
+mon_projet/src/itsdangerous/encoding.py,19.3,Moyen,Analysé
+mon_projet/src/itsdangerous/__init__.py,17.3,Moyen,Analysé
+mon_projet/src/itsdangerous/exc.py,11.7,Faible,Analysé
+mon_projet/tests/test_itsdangerous/test_timed.py,10.8,Faible,Analysé
+mon_projet/tests/test_itsdangerous/test_url_safe.py,10.2,Faible,Analysé
+mon_projet/tests/test_itsdangerous/test_encoding.py,9.8,Faible,Analysé
+mon_projet/docs/conf.py,9.7,Faible,Analysé
+mon_projet/tests/test_itsdangerous/__init__.py,,-,Vide

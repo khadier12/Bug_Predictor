@@ -1,0 +1,5 @@
+split,regle,lignes_retirees
+val,contenu présent dans test,31
+train,contenu présent dans val ou test,798
+train,même contenu avec deux labels,2177
+train,doublon exact,1431

@@ -1,0 +1,4 @@
+comparaison,contenus_identiques,%_contenus,meme_fichier,%_fichiers
+val déjà présent dans train,356,3.65,9255,94.87
+test déjà présent dans train,330,3.39,9212,94.57
+test déjà présent dans val,35,0.36,5226,53.65

@@ -1,0 +1,4 @@
+split,lignes_initiales,content_manquant,contenu_vide_supprime,lignes_finales,defectueux,sains,taux_defectueux
+train,193420,2516,281,190623,91177,99446,0.47831059211113036
+val,10000,218,27,9755,1246,8509,0.12772936955407482
+test,10000,231,28,9741,1246,8495,0.12791294528282518

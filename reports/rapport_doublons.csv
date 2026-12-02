@@ -1,0 +1,4 @@
+split,lignes,depots,commits,fichiers_uniques,contenus_en_double,commit_fichier_en_double,contenus_labels_contradictoires
+train,190623,25,81563,29209,2896,0,1071
+val,9755,24,8237,6000,20,0,1
+test,9741,24,8195,6082,13,0,0

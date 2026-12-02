@@ -1,0 +1,12 @@
+chemin_relatif,lignes,colonnes,row_groups,taille_Mo
+jit_bug_prediction_splits/random/test.parquet.gzip,10000,8,1,4.59
+jit_bug_prediction_splits/random/train.parquet.gzip,193420,8,1,90.54
+jit_bug_prediction_splits/random/val.parquet.gzip,10000,8,1,4.52
+jit_bug_prediction_splits/time/test.parquet.gzip,10000,8,1,4.04
+jit_bug_prediction_splits/time/train.parquet.gzip,185369,8,1,85.2
+jit_bug_prediction_splits/time/val.parquet.gzip,10000,8,1,4.06
+line_bug_prediction_splits/random/test.parquet.gzip,10000,8,1,45.35
+line_bug_prediction_splits/random/train.parquet.gzip,193420,8,1,893.0
+line_bug_prediction_splits/random/val.parquet.gzip,10000,8,1,46.76
+line_bug_prediction_splits/time/test.parquet.gzip,10000,8,1,46.34
+line_bug_prediction_splits/time/val.parquet.gzip,10000,8,1,44.89

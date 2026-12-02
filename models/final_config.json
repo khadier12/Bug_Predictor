@@ -1,0 +1,6 @@
+{
+  "model": "xgboost",
+  "decision_threshold": 0.1652938786844394,
+  "medium_threshold": 0.16946995374695364,
+  "high_threshold": 0.23201657330332498
+}

@@ -1,0 +1,4 @@
+split,lignes,sains,defectueux,%_defectueux
+train,176274,86706,89568,50.81
+val,8832,7589,1243,14.07
+test,8874,7628,1246,14.04

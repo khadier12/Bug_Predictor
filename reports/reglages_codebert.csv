@@ -1,0 +1,5 @@
+tete,reglage,pr_auc_val,temps_s
+logistic_regression,{'C': 0.001},0.21348715958033065,33.4
+logistic_regression,{'C': 0.01},0.21664522357717103,65.1
+codebert_mlp,{'hidden': 128},0.2446951588251998,20.6
+codebert_mlp,{'hidden': 256},0.24917925597658633,29.5
